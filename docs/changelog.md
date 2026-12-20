@@ -52,6 +52,7 @@
 - Removed Kukri
 - Removed Duelist
 - Removed Hardhat
+- Removed Rebounder
 - Removed Spreadstower
 - Removed Superspreader
 - Removed Flank Blaster
