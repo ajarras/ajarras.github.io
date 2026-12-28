@@ -350,10 +350,6 @@ void !(function () {
 		KEY_UP: 87,
 		KEY_RIGHT: 68,
 		KEY_DOWN: 83,
-		KEY_LEFT_ARROW: 37,
-		KEY_UP_ARROW: 38,
-		KEY_RIGHT_ARROW: 39,
-		KEY_DOWN_ARROW: 40,
 		KEY_UPGRADE_MAX: 77,
 		KEY_AUTO_SPIN: 67,
 		KEY_AUTO_FIRE: 69,
@@ -1641,24 +1637,14 @@ void !(function () {
 				case global.KEY_UPGRADE_MAX:
 					this.statMaxing = true;
 					break;
-				case global.KEY_UP_ARROW:
-					break
 				case global.KEY_UP:
 					this.parent.socket.cmd.set(0, true);
-					break;
-				case global.KEY_DOWN_ARROW:
 					break;
 				case global.KEY_DOWN:
 					this.parent.socket.cmd.set(1, true);
 					break;
-				case global.KEY_LEFT_ARROW:
-					if (UpgradeTree.isOpen) UpgradeTree.scroll -= (UpgradeTree.iconSize + UpgradeTree.iconMargin) * 10 / UpgradeTree.iconScale;
-					break;
 				case global.KEY_LEFT:
 					this.parent.socket.cmd.set(2, true);
-					break;
-				case global.KEY_RIGHT_ARROW:
-					if (UpgradeTree.isOpen) UpgradeTree.scroll += (UpgradeTree.iconSize + UpgradeTree.iconMargin) * 10 / UpgradeTree.iconScale;
 					break;
 				case global.KEY_RIGHT:
 					this.parent.socket.cmd.set(3, true);
@@ -1694,7 +1680,7 @@ void !(function () {
 								if (UpgradeTree.tree.length === 0) {
 									UpgradeTree.generateData();
 								};
-								messages.push({ text: "Use arrow keys or scroll to pan upgrade tree.", status: 2, alpha: 0, time: Date.now(), color: color.guiblack });
+								messages.push({ text: "Use scroll to pan the upgrade tree left and right.", status: 2, alpha: 0, time: Date.now(), color: color.guiblack });
 								messages.push({ text: "Click on an icon to view information sidebar.", status: 2, alpha: 0, time: Date.now(), color: color.guiblack });
 								messages.push({ text: "Click on blank space to close sidebar.", status: 2, alpha: 0, time: Date.now(), color: color.guiblack });
 								messages.push({ text: "Press U to close.", status: 2, alpha: 0, time: Date.now(), color: color.guiblack });
@@ -1827,19 +1813,15 @@ void !(function () {
 				case global.KEY_UPGRADE_MAX:
 					this.statMaxing = false;
 					break;
-				case global.KEY_UP_ARROW:
 				case global.KEY_UP:
 					this.parent.socket.cmd.set(0, false);
 					break;
-				case global.KEY_DOWN_ARROW:
 				case global.KEY_DOWN:
 					this.parent.socket.cmd.set(1, false);
 					break;
-				case global.KEY_LEFT_ARROW:
 				case global.KEY_LEFT:
 					this.parent.socket.cmd.set(2, false);
 					break;
-				case global.KEY_RIGHT_ARROW:
 				case global.KEY_RIGHT:
 					this.parent.socket.cmd.set(3, false);
 					break;
