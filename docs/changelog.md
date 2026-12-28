@@ -28,6 +28,7 @@
 - Made Dread-Ship branch from Expedition and Beegun
 - Fixed some branching and tier errors
 - Made the upgrade tree root from Basic by default
+- Removed arrow key motion input and the keyboard buttons that fire, the class tree is still scrollable with scroll wheel
 - Removed Demoist and replaced it with Chute in all branches
 - Removed Demolitioner, replaced it with Trough in all branches
 - Removed almost all of the Bird branch, except for Peacock which now branches from Booster
