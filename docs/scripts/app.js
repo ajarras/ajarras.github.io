@@ -377,7 +377,6 @@ void !(function () {
 		KEY_UPGRADE_TREE: 85,
 		message: "Connecting",
 		KEY_TELEPORT: 84,
-		KEY_FUCK_YOU: 192,
 		KEY_KILL_MOUSE: 75,
 		CHAT_KEY: 70,
 		DEV_CHAT_KEY: 220,
