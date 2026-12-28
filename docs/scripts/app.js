@@ -368,9 +368,7 @@ void !(function () {
 		KEY_UPGRADE_MOB: 56,
 		KEY_UPGRADE_RGN: 57,
 		KEY_UPGRADE_SHI: 48,
-		KEY_MOUSE_0: 32,
-		KEY_MOUSE_1: 86,
-		KEY_MOUSE_2: 16,
+		KEY_SPACE: 32,
 		KEY_LEVEL_UP: 78,
 		KEY_FUCK_YOU: 192,
 		KEY_RECORD: 90,
@@ -1665,15 +1663,6 @@ void !(function () {
 				case global.KEY_RIGHT:
 					this.parent.socket.cmd.set(3, true);
 					break;
-				case global.KEY_MOUSE_0:
-					this.parent.socket.cmd.set(4, true);
-					break;
-				case global.KEY_MOUSE_1:
-					this.parent.socket.cmd.set(5, true);
-					break;
-				//case global.KEY_MOUSE_2:
-					//this.parent.socket.cmd.set(6, true);
-					//break;
 				case global.KEY_LEVEL_UP:
 					this.parent.socket.talk("L");
 					break;
@@ -1854,15 +1843,6 @@ void !(function () {
 				case global.KEY_RIGHT:
 					this.parent.socket.cmd.set(3, false);
 					break;
-				case global.KEY_MOUSE_0:
-					this.parent.socket.cmd.set(4, false);
-					break;
-				case global.KEY_MOUSE_1:
-					this.parent.socket.cmd.set(5, false);
-					break;
-				//case global.KEY_MOUSE_2:
-					//this.parent.socket.cmd.set(6, false);
-					//break;
 			}
 		}
 		mouseDown(mouse) {
